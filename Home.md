@@ -29,7 +29,7 @@ Me considero una persona responsable, puntual, proactiva, apasionada, que busca 
 
 
 
-<b>Yuri Andrea Carrillo Moreno (CTO, Arquitecto, Desarrollador)</b>
+<b>Yuri Andrea Carrillo Moreno (Desarrollador, Arquitecto, Gerente de proyectos)</b>
 
 <p align="left"> <img src="https://github.com/IngSwEspec2030/QuickTask/blob/master/20200813_182003%20(1).jpg" width="300"/></p> 
 
@@ -39,9 +39,10 @@ Ingeniera de Sistemas con experiencia en coordinación de equipos de desarrollo 
 <b>Responsabilidades:</b>
 
 Responsabilidades:
-  -  Planificación del proyecto
-  -  Seguimiento de cronograma
-  -  Solución de problemas
+  - Planificación del proyecto
+  - Seguimiento de cronograma
+  - Generación informes de seguimiento
+  - Solución de problemas
   - Gestión de requerimientos funcionales y no funcionales.
   - Selección de tecnologías a utilizar.
   - Diseño y mejoras de la arquitectura.
