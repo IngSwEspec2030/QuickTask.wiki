@@ -2,7 +2,7 @@
 
 <h2>Presentación del grupo</h2>
 
-<b>Cindy Lorena Hernández Merchán (Líder de desarrollo)</b>
+<b>Cindy Lorena Hernández Merchán (Desarrollador, Arquitecto, Jefe de Desarrollo)</b>
 
 <p align="left"> <img src="https://github.com/IngSwEspec2030/QuickStart/blob/master/WhatsApp%20Image%202020-08-07%20at%207.31.39%20PM.jpeg" width="300"/></p> 
 
@@ -12,14 +12,24 @@ Ingeniera de sistemas enfocada hacía la parte de desarrollo, generalmente como 
 Me considero una persona responsable, puntual, proactiva, apasionada, que busca crecer personalmente y profesionalmente. Me encanta retarme y aprender nuevas herramientas; siempre estoy abierta a diferentes opciones.
 
 <b>Responsabilidades:</b>
+  - Gestión de requerimientos funcionales y no funcionales.
+  - Selección de tecnologías a utilizar.
+  - Diseño y mejoras de la arquitectura.
+  - Dirección técnica del software.
+  - Asegurador de calidad.
   - Codificación e implementación de los diseños realizados por el arquitecto.
   - Documentación del código realizado.
   - Testing de la aplicación.
   - Configuración de ambientes de producción y de pruebas.
   - Desarrollo fullstack.
   - Soporte.
-  
-<b>Yuri Andrea Carrillo Moreno (CTO)</b>
+  - Supervisión y coordinación de desarrollo de la solución
+  - Generación estándares de desarrollo de software
+
+
+
+
+<b>Yuri Andrea Carrillo Moreno (CTO, Arquitecto, Desarrollador)</b>
 
 <p align="left"> <img src="https://github.com/IngSwEspec2030/QuickTask/blob/master/20200813_182003%20(1).jpg" width="300"/></p> 
 
@@ -32,8 +42,19 @@ Responsabilidades:
   -  Planificación del proyecto
   -  Seguimiento de cronograma
   -  Solución de problemas
+  - Gestión de requerimientos funcionales y no funcionales.
+  - Selección de tecnologías a utilizar.
+  - Diseño y mejoras de la arquitectura.
+  - Dirección técnica del software.
+  - Asegurador de calidad.
+  - Codificación e implementación de los diseños realizados por el arquitecto.
+  - Documentación del código realizado.
+  - Testing de la aplicación.
+  - Configuración de ambientes de producción y de pruebas.
+  - Desarrollo fullstack.
+  - Soporte.
 
-<b>Francisco Alejandro Niño Suarez (Arquitecto de soluciones)</b>
+<b>Francisco Alejandro Niño Suarez (Administrador de calidad, Arquitecto, Desarrollador)</b>
 
 <p align="left"> <img src="https://avatars0.githubusercontent.com/u/64390740?s=460&u=23bba49715da5eee503f5e3ac020a5ec29d42420&v=4" width="300"/></p> 
 
@@ -48,8 +69,17 @@ Siempre adquiriendo nuevos conocimientos y aprendiendo día a día.
  - Diseño y mejoras de la arquitectura.
  - Dirección técnica del software.
  - Asegurador de calidad.
+ - Codificación e implementación de los diseños realizados por el arquitecto.
+ - Documentación del código realizado.
+ - Testing de la aplicación.
+ - Configuración de ambientes de producción y de pruebas.
+ - Desarrollo fullstack.
+ - Soporte.
+ - Administración y control de configuraciones
+ - Garantizar funcionamiento de la solución
 
-<b>Diego Armando Gomez Cuervo (CPO)</b>
+
+<b>Diego Armando Gomez Cuervo (Desarrollador, Arquitecto, Director de calidad)</b>
 
 <p align="left"> <img src="https://avatars2.githubusercontent.com/u/1482074?s=460&u=104af5fa3617a34e84ce2383b94066572abcbfbe&v=4" width="300"/></p> 
 
@@ -57,10 +87,19 @@ Profesional en Ingeniería de Sistemas, apasionado por el emprendimiento y la cr
 
 <b>Responsabilidades:</b>
 
-<ul>
-  <li>Crear y administrar el roadmap del producto</li>
-  <li>Definir la estrategia de earlyadopter y masificación del producto</li>
-  <li>Administrar las prioridades de los stakeholders sobre el producto</li>
-  <li>Documentar y realizar los planes de acción para insights del producto</li>
-</ul>
+ - Supervisión y coordinación de pruebas de calidad de la solución
+ - Generación plan de pruebas 
+ - Generación métricas de calidad
+ - Gestión de requerimientos funcionales y no funcionales.
+ - Selección de tecnologías a utilizar.
+ - Diseño y mejoras de la arquitectura.
+ - Dirección técnica del software.
+ - Asegurador de calidad.
+ - Codificación e implementación de los diseños realizados por el arquitecto.
+ - Documentación del código realizado.
+ - Testing de la aplicación.
+ - Configuración de ambientes de producción y de pruebas.
+ - Desarrollo fullstack.
+ - Soporte.
+
 
