@@ -1,3 +1,5 @@
+# Entrega 1: Presentación del proyecto Ingeniería de Software
+
 En la siguiente URL se encuentra la documentación del proyecto:
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/QuickTask.pdf
@@ -6,7 +8,7 @@ Actas de reunión de la entrega 1:
 
 Las actas de reunión se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
 
-# ### # Entrega 2: Diagramas de la arquitectura del proyecto 
+# Entrega 2: Diagramas de la arquitectura del proyecto 
 
 Diagrama de casos de uso:
 
