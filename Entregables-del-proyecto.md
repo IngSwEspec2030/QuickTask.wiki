@@ -34,6 +34,11 @@ Informe gerencial:
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Actas/Reporte%20Gerencial.docx
 
+Alcance modificado:
+Para cumplir con los tiempos estimados se disminuyó el alcance, donde los items que se encuentran en amarillo se definió que no se van a desarrollar y se acotó el alcance en el login.
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario%20estimaci%C3%B3n.xlsx
+
 Actas de reunión entrega 2:
 
 Las actas de reunión 4 y 5 se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
