@@ -34,5 +34,6 @@ Informe gerencial:
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Actas/Reporte%20Gerencial.docx
 
+Actas de reunión entrega 2:
 
 Las actas de reunión 4 y 5 se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
