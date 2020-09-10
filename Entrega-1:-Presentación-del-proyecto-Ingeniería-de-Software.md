@@ -4,8 +4,25 @@ https://github.com/IngSwEspec2030/QuickTask/blob/master/QuickTask.pdf
 
 Actas de reunión de la entrega 1:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Acta%20Reuni%C3%B3n%2001.pdf
+Las actas de reunión se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Acta%20Reuni%C3%B3n%2002.pdf
+Diagrama de casos de uso:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Acta%20Reuni%C3%B3n%2003.pdf
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/UCD_CreateTask.jpg
+
+Diagrama de clases:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CD_QuickTask.jpg
+
+Diagrama de componentes:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPD_QuickTaskBasic.jpg
+
+Diagrama de componentes detallado:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPM_QuickTaskDetail.jpg
+
+Diagrama de despliegue:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/DD_QuickTask.jpg
+
