@@ -6,6 +6,8 @@ Actas de reunión de la entrega 1:
 
 Las actas de reunión se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
 
+# ### # Entrega 2: Diagramas de la arquitectura del proyecto 
+
 Diagrama de casos de uso:
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/UCD_CreateTask.jpg
@@ -25,4 +27,8 @@ https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPM_QuickTaskD
 Diagrama de despliegue:
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/DD_QuickTask.jpg
+
+Informe gerencial:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Actas/Reporte%20Gerencial.docx
 
