@@ -30,6 +30,10 @@ Diagrama de despliegue:
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/DD_QuickTask.jpg
 
+Diagrama de entidad relación:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/quicktask.jpg
+
 Informe gerencial:
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Actas/Reporte%20Gerencial.docx
