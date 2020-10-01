@@ -43,17 +43,47 @@ Para cumplir con los tiempos estimados se disminuyó el alcance, donde los items
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario%20estimaci%C3%B3n.xlsx
 
-Actas de reunión entrega final:
+Documentos entrega final:
+
+1. Actas de reunión entrega final:
 
 Las actas de reunión 4, 5, 6, 7 y 8 se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
 
-El informe gerencial se encuentran en el archivo: https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario%20estimaci%C3%B3n.xlsx
+En la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Entrega%20final
+Se encuentran los siguientes documentos:
+
+1. El informe gerencial se encuentran en el archivo Historias de Usuario estimación.xlsx
 con los siguientes puntos:
-1. Planeado vs ejecutado.
-2. Burndown chart.
+ - Planeado vs ejecutado.
+ - Burndown chart.
 
-El starfish se encuentra en la siguiente ruta:
-https://github.com/IngSwEspec2030/QuickTask/blob/master/StarFish.jpg
+2. El starfish se encuentra bajo el nombre StarFish.jpg
 
-Los ejemplos que vamos a ejecutar en la prueba final se encuentran en el documento https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final.docx
+Los ejemplos que vamos a ejecutar en la prueba final se encuentran en el documento Entrega final.docx
+
+3. Los diagramas actualizados
+
+- Diagrama de casos de uso:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/UCD_CreateTask.jpg
+
+Diagrama de clases:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CD_QuickTask.jpg
+
+Diagrama de componentes:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CPD_QuickTaskBasic.jpg
+
+Diagrama de componentes detallado:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CPD_QuickTaskDetail.jpg
+
+Diagrama de despliegue:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/DD_QuickTask.jpg
+
+Diagrama de entidad relación:
+
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/quicktask.jpg
 
