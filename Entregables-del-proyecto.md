@@ -43,6 +43,8 @@ Para cumplir con los tiempos estimados se disminuyó el alcance, donde los items
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario%20estimaci%C3%B3n.xlsx
 
+# Entrega final
+
 Documentos entrega final:
 
 1. Actas de reunión entrega final:
