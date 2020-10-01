@@ -61,9 +61,9 @@ con los siguientes puntos:
 
 2. El starfish se encuentra bajo el nombre StarFish.jpg
 
-Los ejemplos que vamos a ejecutar en la prueba final se encuentran en el documento Entrega final.docx
+3. Los ejemplos que vamos a ejecutar en la prueba final se encuentran en el documento Entrega final.docx
 
-3. Los diagramas actualizados
+4. Diagramas corregidos
 
 - Diagrama de casos de uso:
 
