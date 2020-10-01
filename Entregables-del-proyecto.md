@@ -47,3 +47,13 @@ Actas de reunión entrega final:
 
 Las actas de reunión 4, 5, 6, 7 y 8 se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
 
+El informe gerencial se encuentran en el archivo: https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario%20estimaci%C3%B3n.xlsx
+con los siguientes puntos:
+1. Planeado vs ejecutado.
+2. Burndown chart.
+
+El starfish se encuentra en la siguiente ruta:
+https://github.com/IngSwEspec2030/QuickTask/blob/master/StarFish.jpg
+
+Los ejemplos que vamos a ejecutar en la prueba final se encuentran en el documento https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final.docx
+
