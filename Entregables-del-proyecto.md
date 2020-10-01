@@ -43,6 +43,7 @@ Para cumplir con los tiempos estimados se disminuyó el alcance, donde los items
 
 https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario%20estimaci%C3%B3n.xlsx
 
-Actas de reunión entrega 2:
+Actas de reunión entrega final:
 
-Las actas de reunión 4 y 5 se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
+Las actas de reunión 4, 5, 6, 7 y 8 se encuentran en la carpeta https://github.com/IngSwEspec2030/QuickTask/tree/master/Actas
+
