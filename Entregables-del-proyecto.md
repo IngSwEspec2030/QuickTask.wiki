@@ -28,7 +28,7 @@ https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPM_QuickTaskD
 
 Diagrama de despliegue:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/DD_QuickTask.jpg
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/DD_QuickTask.jpg
 
 Diagrama de entidad relación:
 
