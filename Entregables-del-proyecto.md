@@ -20,15 +20,15 @@ https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CD_QuickTask.j
 
 Diagrama de componentes:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CPD_QuickTaskBasic.jpg
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPD_QuickTaskBasic.jpg
 
 Diagrama de componentes detallado:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CPD_QuickTaskDetail.jpg
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPM_QuickTaskDetail.jpg
 
 Diagrama de despliegue:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/DD_QuickTask.jpg
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/DD_QuickTask.jpg
 
 Diagrama de entidad relación:
 
