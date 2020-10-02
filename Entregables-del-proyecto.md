@@ -41,7 +41,7 @@ https://github.com/IngSwEspec2030/QuickTask/blob/master/Actas/Reporte%20Gerencia
 Alcance modificado:
 Para cumplir con los tiempos estimados se disminuyó el alcance, donde los items que se encuentran en amarillo se definió que no se van a desarrollar y se acotó el alcance en el login.
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario%20estimaci%C3%B3n.xlsx
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Historias%20de%20Usuario.xlsx
 
 # Entrega final
 
