@@ -24,7 +24,7 @@ https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CPD_Quic
 
 Diagrama de componentes detallado:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPM_QuickTaskDetail.jpg
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CPD_QuickTaskDetail.jpg
 
 Diagrama de despliegue:
 
