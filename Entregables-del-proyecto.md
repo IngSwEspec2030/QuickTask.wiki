@@ -20,7 +20,7 @@ https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CD_QuickTask.j
 
 Diagrama de componentes:
 
-https://github.com/IngSwEspec2030/QuickTask/blob/master/Diagramas/CPD_QuickTaskBasic.jpg
+https://github.com/IngSwEspec2030/QuickTask/blob/master/Entrega%20final/CPD_QuickTaskBasic.jpg
 
 Diagrama de componentes detallado:
 
